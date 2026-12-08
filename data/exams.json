@@ -49,22 +49,6 @@
  },
  {
   "year": 2026,
-  "name": "국가기술자격 기능사 (2026년도 제39회)",
-  "written": {
-   "applyStart": "2026-12-01",
-   "applyEnd": "2026-12-01",
-   "exam": "2026-12-07",
-   "pass": "2026-12-07"
-  },
-  "practical": {
-   "applyStart": null,
-   "applyEnd": null,
-   "exam": null,
-   "pass": null
-  }
- },
- {
-  "year": 2026,
   "name": "국가기술자격 기능사 (2026년도 제4회)",
   "written": {
    "applyStart": "2026-09-10",
