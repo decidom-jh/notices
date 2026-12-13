@@ -1,21 +1,5 @@
 [
  {
-  "id": "bizinfo:PBLN_000000000117730",
-  "source": "bizinfo",
-  "title": "[경기] 김포시 2026년 음식점 위생등급 지정업소 종합청소비 지원사업 참여업소 모집 공고",
-  "org": "경기도",
-  "realm": "경영",
-  "target": "소상공인",
-  "summary": "김포시에서는 「식품위생법 」 제47조의 2에 의거 음식점 위생등급 지정업소를 대상으로 ‘2026년 음식점 위생등급제 지정업소 종합청소비 지원사업’ 참여업소를 아래와 같이 모집하오니 관심있는 업소는 신청하여 주시기 바랍니다. ☞ 신청일 기준 위생등급제 지정 후 1년 경과한 일반ㆍ휴게음식점 ☞ 1개 업소당 최대 70만원 이내(연 1회) 지원 - 주방시설(닥트, 후드, 환풍기, 제빙기 등) 청소비 - 주방, 객석, 객실의 바닥, 벽 등 청소비",
-  "regions": [
-   "경기"
-  ],
-  "start": "2026-01-07",
-  "end": "2026-12-12",
-  "period": "",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117730"
- },
- {
   "id": "bizinfo:PBLN_000000000128213",
   "source": "bizinfo",
   "title": "[부산] 2026년 해운항만산업 우수기업 인증 및 지원 사업 역량강화 지원사업 모집 공고(정책연구 2차)",
@@ -6854,22 +6838,6 @@
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127843"
  },
  {
-  "id": "bizinfo:PBLN_000000000127809",
-  "source": "bizinfo",
-  "title": "[경기] 2026년 국내ㆍ외 우수 물기술 인ㆍ검증 지원사업 참여기업 모집 연장 공고",
-  "org": "경기도",
-  "realm": "기술",
-  "target": "중소기업",
-  "summary": "경기도 물기업의 우수제품 및 기술의 신뢰도를 높이고, 시장 경쟁력 강화지원을 위한 2026년 「국내ㆍ외 우수 물기술 인ㆍ검증 지원사업」 참여기업을 다음과 같이 공개 모집합니다. ☞ 공고일 현재 경기도에 본사 또는 공장이 소재한 물기업으로서, 국내ㆍ외 물기술 인ㆍ검증 취득 후, 인증서 교부일이 ’25~’26년도 해당 기업 -「물관리기술 발전 및 물산업 진흥에 관한 법률」 제2조제2호 및「경기도 물관리기술 발전 및 물산업 진흥에 관한 조례」 제2조제2호에 따른 물산업을 영위하는 기업 -「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제13조에 따른 결격사유가 없는 자로서 같은 법 제31조에 의한 부정당업자의 입찰 참가 자격을 제한받지 아니하는 자 ☞ 물관련 기술 및 제품의 우수성 증명을 위해 자발적으로 취득한 국내ㆍ외 물기술 인ㆍ검증 소요 비용 지원 - 인ㆍ검증 신청비, 시험비, 심사비, 법정대리인 선임비 등 - (국내인증) 기업 당 최대 4백만 원 / (해외인증) 기업 당 최대 6백만 원",
-  "regions": [
-   "경기"
-  ],
-  "start": null,
-  "end": null,
-  "period": "예산 소진시까지",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127809"
- },
- {
   "id": "bizinfo:PBLN_000000000127805",
   "source": "bizinfo",
   "title": "[경기] 화성시 2026년 중소기업지원센터 제품 홍보관 참여기업 모집 공고",
@@ -7109,22 +7077,6 @@
   "end": null,
   "period": "예산 소진시까지",
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127545"
- },
- {
-  "id": "bizinfo:PBLN_000000000127528",
-  "source": "bizinfo",
-  "title": "[제주] 2026년 그린 MICE 인센티브 지원 추가 공고",
-  "org": "제주특별자치도",
-  "realm": "경영",
-  "target": "중소기업",
-  "summary": "제주관광공사에서 다음과 같이 < 2026 그린 MCIE 인센티브 지원 > 추가 모집을 진행합니다. ☞ 공고일로부터 2026년 12월 11일까지 제주에서 개최하는 현장참가자 100명 이상의 국내ㆍ외 회의를 그린 MICE로 운영하는 기업 등 ☞ 그림 MICE 이행항목 이행에 따른 그린 MICE 인센티브 지원 - 지원한도 최대 500만원 이내 ※ 자세한 지원내용 공고문 참조",
-  "regions": [
-   "제주"
-  ],
-  "start": null,
-  "end": null,
-  "period": "예산 소진시까지",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127528"
  },
  {
   "id": "bizinfo:PBLN_000000000127517",
@@ -7706,22 +7658,6 @@
   "end": null,
   "period": "모집 완료시",
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127092"
- },
- {
-  "id": "bizinfo:PBLN_000000000127061",
-  "source": "bizinfo",
-  "title": "[경기] 2026년 경기지역 중소기업 온라인 채용관 참가기업 모집 공고",
-  "org": "중소벤처기업부",
-  "realm": "인력",
-  "target": "중소기업",
-  "summary": "경기지역 중소기업과 구직자 간의 시ㆍ공간 제약이 없는 전용 온라인 채용 창구를 운영하여 일자리 미스매치를 해소하고자 「2026년 경기지역 중소기업 온라인 채용관」 참가기업을 다음과 같이 모집합니다. ☞ 경기지역 소재 중소기업 - 사업자등록증 상 주소가 경기지역 소재(본점 또는 지점)인 혁신형 중소기업 또는 창업 중소기업(신청일 현재 유효) ☞ PCㆍ모바일 전용 채용관 운영 및 홍보 지원 ※ 자세한 지원내용 공고문 참조",
-  "regions": [
-   "경기"
-  ],
-  "start": null,
-  "end": null,
-  "period": "선착순 접수",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127061"
  },
  {
   "id": "bizinfo:PBLN_000000000127029",
@@ -8913,22 +8849,6 @@
   "end": null,
   "period": "지원내용별 상이",
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126172"
- },
- {
-  "id": "bizinfo:PBLN_000000000126171",
-  "source": "bizinfo",
-  "title": "[경남] 진주시 2026년 신중년 내일이음 50+ 사업 참여기업 모집 변경 공고",
-  "org": "경상남도",
-  "realm": "인력",
-  "target": "중소기업",
-  "summary": "신중년 구직자에게 재취업 기회를 제공하고, 관내 중소ㆍ중견기업의 인건비 부담을 완화하기 위한 「2026년 신중년 내일이음 50+사업」 참여기업 모집을 다음과 같이 변경 공고하오니 많은 참여 바랍니다. ☞ 주민등록상 주소지를 경남도에 둔 만40세 이상 64세 이하 중장년 구직자를 2026. 1. 1. 이후 신규 채용한 진주시 소재 중소ㆍ중견기업 ☞ 신중년 구직자를 고용한 기업에 고용장려금 지원 - 근로자 1인당 50만원×5개월=250만원",
-  "regions": [
-   "경남"
-  ],
-  "start": null,
-  "end": null,
-  "period": "예산 소진시까지",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126171"
  },
  {
   "id": "bizinfo:PBLN_000000000126150",
@@ -11160,22 +11080,6 @@
   "end": null,
   "period": "예산 소진시까지",
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123451"
- },
- {
-  "id": "bizinfo:PBLN_000000000123384",
-  "source": "bizinfo",
-  "title": "[울산] 울주군 2026년 소상공인 직원 신규채용 인건비 지원사업 모집 정정 공고",
-  "org": "울산광역시",
-  "realm": "인력",
-  "target": "소상공인",
-  "summary": "울산광역시 울주군은 소상공인의 경영부담 완화 및 일자리 창출을 위하여 ‘울주군 소상공인 직원 신규채용 인건비 지원사업’의 참여자를 다음과 같이 모집 공고합니다. ☞ 울주군 관내에서 영업중인 소상공인 중 지정 기간 내(2026. 1. 1. ~ 9. 1.) 18세 이상 근로자를 신규 채용한 사업주(4대보험 가입, 근로계약서 기준) ※ 자세한 지원대상 공고문 참조 ☞ 기업당 최대 2명 이내 지원 - (월 100시간 이상 근로) 3개월 고용유지 시 150만원(50만원×3개월), 6개월 고용유지 시 50만원(1회) 지원 - (월 60시간 이상 근로) 3개월 고용유지 시 120만원(40만원×3개월), 6개월 고용유지 시 50만원(1회) 지원",
-  "regions": [
-   "울산"
-  ],
-  "start": null,
-  "end": null,
-  "period": "예산 소진시까지",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123384"
  },
  {
   "id": "bizinfo:PBLN_000000000123383",
@@ -13529,22 +13433,6 @@
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120527"
  },
  {
-  "id": "bizinfo:PBLN_000000000120514",
-  "source": "bizinfo",
-  "title": "[경기] 안양시 2026년 중소기업 해외지사화 지원사업 공고",
-  "org": "경기도",
-  "realm": "수출",
-  "target": "중소기업",
-  "summary": "안양산업진흥원은 공공기관의 해외 네트워크를 현지 비즈니스 거점으로 활용하여 관내 중소기업의 해외진출 및 수출 촉진을 지원하기 위한 「2026년 중소기업 해외지사화 지원 사업」 시행을 다음과 같이 공고합니다. ☞ 안양시 본사 또는 공장 소재 중소기업기본법 제2조에 의한 중소기업 - 2026년 산업통상자원부 해외지사화 사업 협약 체결 완료 기업 ☞ 해외지사화 사업 참가비 최대 2,000천원 지원 - 기초 마케팅 지원, 마케팅 및 수출지원, 수출 및 현지화 지원",
-  "regions": [
-   "경기"
-  ],
-  "start": null,
-  "end": null,
-  "period": "예산 소진시까지",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120514"
- },
- {
   "id": "bizinfo:PBLN_000000000120512",
   "source": "bizinfo",
   "title": "[울산] 2026년 1차 통상변화 대응 중소기업 육성자금 지원계획 변경 공고",
@@ -13575,22 +13463,6 @@
   "end": null,
   "period": "예산 소진시까지",
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120509"
- },
- {
-  "id": "bizinfo:PBLN_000000000120495",
-  "source": "bizinfo",
-  "title": "[강원] 2026년 수요기술 발굴 및 기술멘토링 지원사업 참여기업 모집 공고(전기차 충돌 후 배터리 핵심부품 안전성 확보 지원사업)",
-  "org": "강원특별자치도",
-  "realm": "기술",
-  "target": "중소기업",
-  "summary": "2026년 도내 전기ㆍ수소차 배터리 분야 기업의 수요기술과 기술적 애로사항을 상시 해결하고 기술경쟁력 강화를 위한 수요기술 발굴 및 기술멘토링 지원사업을 추진하고자 하오니 기술이전ㆍ사업화에 관심있는 기업들의 많은 참여를 바랍니다. ☞ 2026년 도내 전기ㆍ수소차 분야 기술이전 완료 또는 기술도입 예정기업 ☞ 전문가 매칭을 통한 애로기술 해결 상담(기업당 최대 3회 컨설팅) 지원 ※ 자세한 지원내용 공고문 참조",
-  "regions": [
-   "강원"
-  ],
-  "start": null,
-  "end": null,
-  "period": "예산 소진시까지",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120495"
  },
  {
   "id": "bizinfo:PBLN_000000000120443",
@@ -15125,22 +14997,6 @@
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119434"
  },
  {
-  "id": "bizinfo:PBLN_000000000119421",
-  "source": "bizinfo",
-  "title": "[대전] 2026년 우정청 국제특송비 지원사업 모집 공고",
-  "org": "대전광역시",
-  "realm": "수출",
-  "target": "중소기업",
-  "summary": "대전일자리경제진흥원에서는「2026 우정청 국제특송비 지원사업」을 통해 해외시장 개척과 수출경쟁력을 강화할 수 있도록 아래와 같이 참여기업을 모집하오니 많은 관심과 참여 바랍니다. ☞ 대전광역시에 본사 또는 공장이 소재한 중소기업 (단, 전년도 EMS를 통한 수출실적증빙 제출 필수) - 매 익월 5일 이내 상세목록 리스트 메일 제출 필수(접수: 우정청) ☞ 국제특송비(EMS 이용) 기업별 월 50만원, 연간 300만원 한도 내 지원 - 우정청 : 국제특송(EMS) 요금의 12% 기본할인 - 진흥원 : 할인이 적용된 우편요금의 50% 지원",
-  "regions": [
-   "대전"
-  ],
-  "start": null,
-  "end": null,
-  "period": "예산 소진시까지",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119421"
- },
- {
   "id": "bizinfo:PBLN_000000000119420",
   "source": "bizinfo",
   "title": "[대전] 2026년 수출보증보험료 지원사업 참가기업 모집 공고",
@@ -15959,22 +15815,6 @@
   "end": null,
   "period": "예산 소진시까지",
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118778"
- },
- {
-  "id": "bizinfo:PBLN_000000000118752",
-  "source": "bizinfo",
-  "title": "2026년 한국농수산식품유통공사(aT) 안전성 검사비 지원사업 공고",
-  "org": "농림축산식품부",
-  "realm": "기술",
-  "target": "중소기업",
-  "summary": "aT에서는 우리 수출 농식품의 안전성 확보를 위하여 안전성 검사비(잔류농약ㆍ식품위생)지원사업을 추진하오니, 관심 있는 업체의 많은 신청 바랍니다. ☞ 농식품 수출업체 및 수출농가(법인) ☞ 잔류농약 및 식품위생 검사비 지원(업체당 연간 80백만원) - 지원품목 : 국내산 신선 농축산물, 주원료 50% 이상 국산인 가공식품",
-  "regions": [
-   "전국"
-  ],
-  "start": null,
-  "end": null,
-  "period": "예산 소진시까지",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118752"
  },
  {
   "id": "bizinfo:PBLN_000000000118750",
@@ -17292,22 +17132,6 @@
   "end": null,
   "period": "상시 접수",
   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117782"
- },
- {
-  "id": "bizinfo:PBLN_000000000117770",
-  "source": "bizinfo",
-  "title": "2026년 전라남도 외래관광객 유치 여행사 대상 인센티브 지원 공고",
-  "org": "전남광주통합특별시",
-  "realm": "경영",
-  "target": "중소기업",
-  "summary": "전라남도 외래관광객 유치 확대와 및 부정기ㆍ정기노선 활용을 통한 무안국제공항 및 크루즈항 활성화를 도모하고자 “2026 외래관광객 유치 여행사 대상 인센티브 지원계획”을 다음과 같이 공고합니다. ☞「관광진흥법」 제4조 및 시행령 제2조에 따른 업체 ☞ 외국인 관광객 유치 업체 지원기준에 따라 인센티브 지원 ※ 자세한 지원내용 공고문 참조",
-  "regions": [
-   "전국"
-  ],
-  "start": null,
-  "end": null,
-  "period": "예산 소진시까지",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117770"
  },
  {
   "id": "bizinfo:PBLN_000000000117768",
