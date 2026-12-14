@@ -11340,6 +11340,18 @@
   "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/312000000108"
  },
  {
+  "id": "gov24:312000000115",
+  "name": "장·노 돌봄서비스",
+  "summary": "독거어르신을 대상으로 가정방문, 안부전화, 병원동행 등 수행 지원",
+  "target": "○ 미취업 장애인 15명 ○ 독거어르신 75명",
+  "field": "생활안정",
+  "who": "개인",
+  "org": "서울특별시 서대문구",
+  "orgType": "시군구",
+  "until": "상시신청",
+  "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/312000000115"
+ },
+ {
   "id": "gov24:312000000117",
   "name": "장애인 및 가족치료 지원",
   "summary": "장애인 및 가족을 대상으로 재활치료, 양육코칭 등 서비스 제공",
@@ -11350,6 +11362,18 @@
   "orgType": "시군구",
   "until": "상시신청",
   "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/312000000117"
+ },
+ {
+  "id": "gov24:312000000121",
+  "name": "정신적장애인 시민옹호인 양성 지원",
+  "summary": "정신적 장애인과 지역주민의 관계망을 구축하여 자립지원",
+  "target": "○ 정신적 장애인",
+  "field": "생활안정",
+  "who": "개인",
+  "org": "서울특별시 서대문구",
+  "orgType": "시군구",
+  "until": "상시신청",
+  "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/312000000121"
  },
  {
   "id": "gov24:312000000123",
@@ -44280,6 +44304,18 @@
   "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/475100000001"
  },
  {
+  "id": "gov24:475100000005",
+  "name": "(장수군) 장애인 평생교육이용권 지원",
+  "summary": "장애인 평생교육이용권 지원(1인 35만원)",
+  "target": "○ 장수군에 주소를 둔 19세 이상 등록장애인 10명 -(1순위)기초생활수급자, 차상위계층 (2순위)장애정도가 심한 장애인 (3순위)고령자",
+  "field": "보육·교육",
+  "who": "개인",
+  "org": "전북특별자치도 장수군",
+  "orgType": "시군구",
+  "until": "2026.03.09~2026.03.23",
+  "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/475100000005"
+ },
+ {
   "id": "gov24:476000000102",
   "name": "배봉지 지원",
   "summary": "배 생산자단체 소속 농가에 배봉지 지원",
@@ -74662,6 +74698,18 @@
   "orgType": "광역시도",
   "until": "접수기관 별 상이",
   "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/641000000878"
+ },
+ {
+  "id": "gov24:641000000882",
+  "name": "장애인 자립주택 운영 지원",
+  "summary": "지역사회의 일자리, 일상생활, 주거(임대주택 연계) 등 지원서비스 연계 제공",
+  "target": "자립 희망 장애인",
+  "field": "생활안정",
+  "who": "개인",
+  "org": "경기도",
+  "orgType": "광역시도",
+  "until": "상시신청",
+  "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/641000000882"
  },
  {
   "id": "gov24:642000000035",
