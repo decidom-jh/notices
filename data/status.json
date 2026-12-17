@@ -1,29 +1,18 @@
 {
- "ran": "2026-12-16T09:25:55.216Z",
- "today": "2026-12-16",
+ "ran": "2026-12-17T01:39:20.856Z",
+ "today": "2026-12-17",
  "sources": {
-  "support:bizinfo": {
-   "ok": false,
-   "count": 1069,
-   "note": "받기 실패, 지난 목록 그대로"
-  },
-  "support:kstartup": {
-   "ok": false,
-   "count": 115,
-   "note": "받기 실패, 지난 목록 그대로"
-  },
   "support": {
    "ok": true,
-   "count": 1184
+   "count": 1179
   },
   "services": {
    "ok": true,
-   "count": 8662
+   "count": 8660
   },
   "exams": {
-   "ok": false,
-   "count": 0,
-   "note": "받은 것 없음(지난 파일 그대로)"
+   "ok": true,
+   "count": 5
   }
  }
 }
