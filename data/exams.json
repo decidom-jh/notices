@@ -1,37 +1,5 @@
 [
  {
-  "year": 2026,
-  "name": "국가기술자격 기능사 (2026년도 제107회)",
-  "written": {
-   "applyStart": null,
-   "applyEnd": null,
-   "exam": null,
-   "pass": null
-  },
-  "practical": {
-   "applyStart": "2026-11-27",
-   "applyEnd": "2026-11-27",
-   "exam": "2026-12-07",
-   "pass": "2026-12-22"
-  }
- },
- {
-  "year": 2026,
-  "name": "국가기술자격 기능사 (2026년도 제24회)",
-  "written": {
-   "applyStart": "2026-07-28",
-   "applyEnd": "2026-07-29",
-   "exam": "2026-08-03",
-   "pass": "2026-08-03"
-  },
-  "practical": {
-   "applyStart": "2026-11-26",
-   "applyEnd": "2026-11-27",
-   "exam": "2026-12-07",
-   "pass": "2026-12-22"
-  }
- },
- {
   "year": 2027,
   "name": "국가기술자격 기술사 (2027년도 제141회)",
   "written": {
