@@ -1,24 +1,14 @@
 {
- "ran": "2026-12-29T03:21:17.730Z",
- "today": "2026-12-29",
+ "ran": "2026-12-30T01:43:31.168Z",
+ "today": "2026-12-30",
  "sources": {
-  "support:bizinfo": {
-   "ok": false,
-   "count": 1039,
-   "note": "받기 실패, 지난 목록 그대로"
-  },
-  "support:kstartup": {
-   "ok": false,
-   "count": 110,
-   "note": "받기 실패, 지난 목록 그대로"
-  },
   "support": {
    "ok": true,
-   "count": 1123
+   "count": 1160
   },
   "services": {
    "ok": true,
-   "count": 8655
+   "count": 8647
   },
   "exams": {
    "ok": false,
