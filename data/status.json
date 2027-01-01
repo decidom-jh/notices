@@ -1,19 +1,18 @@
 {
- "ran": "2026-12-31T01:24:34.933Z",
- "today": "2026-12-31",
+ "ran": "2027-01-01T01:43:41.409Z",
+ "today": "2027-01-01",
  "sources": {
   "support": {
    "ok": true,
-   "count": 1166
+   "count": 1036
   },
   "services": {
    "ok": true,
-   "count": 8652
+   "count": 8661
   },
   "exams": {
-   "ok": false,
-   "count": 0,
-   "note": "받은 것 없음(지난 파일 그대로)"
+   "ok": true,
+   "count": 59
   }
  }
 }

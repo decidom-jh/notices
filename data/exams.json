@@ -1,6 +1,790 @@
 [
  {
   "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제105회)",
+  "written": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  },
+  "practical": {
+   "applyStart": "2027-09-10",
+   "applyEnd": "2027-09-10",
+   "exam": "2027-09-27",
+   "pass": "2027-10-21"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제104회)",
+  "written": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  },
+  "practical": {
+   "applyStart": "2027-07-09",
+   "applyEnd": "2027-07-09",
+   "exam": "2027-07-20",
+   "pass": "2027-08-05"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제103회)",
+  "written": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  },
+  "practical": {
+   "applyStart": "2027-06-04",
+   "applyEnd": "2027-06-04",
+   "exam": "2027-06-21",
+   "pass": "2027-07-08"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제102회)",
+  "written": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  },
+  "practical": {
+   "applyStart": "2027-03-26",
+   "applyEnd": "2027-03-26",
+   "exam": "2027-04-05",
+   "pass": "2027-04-22"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제0회)",
+  "written": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  },
+  "practical": {
+   "applyStart": "2027-05-10",
+   "applyEnd": "2027-05-14",
+   "exam": "2027-06-12",
+   "pass": "2027-07-09"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제36회)",
+  "written": {
+   "applyStart": "2027-12-07",
+   "applyEnd": "2027-12-08",
+   "exam": "2027-12-13",
+   "pass": "2027-12-13"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제35회)",
+  "written": {
+   "applyStart": "2027-11-30",
+   "applyEnd": "2027-12-01",
+   "exam": "2027-12-06",
+   "pass": "2027-12-06"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제34회)",
+  "written": {
+   "applyStart": "2027-11-23",
+   "applyEnd": "2027-11-24",
+   "exam": "2027-11-29",
+   "pass": "2027-11-29"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제33회)",
+  "written": {
+   "applyStart": "2027-11-16",
+   "applyEnd": "2027-11-17",
+   "exam": "2027-11-22",
+   "pass": "2027-11-22"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제32회)",
+  "written": {
+   "applyStart": "2027-11-09",
+   "applyEnd": "2027-11-10",
+   "exam": "2027-11-15",
+   "pass": "2027-11-15"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제31회)",
+  "written": {
+   "applyStart": "2027-11-02",
+   "applyEnd": "2027-11-03",
+   "exam": "2027-11-08",
+   "pass": "2027-11-08"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제30회)",
+  "written": {
+   "applyStart": "2027-10-26",
+   "applyEnd": "2027-10-27",
+   "exam": "2027-11-01",
+   "pass": "2027-11-01"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제29회)",
+  "written": {
+   "applyStart": "2027-09-29",
+   "applyEnd": "2027-09-30",
+   "exam": "2027-10-05",
+   "pass": "2027-10-05"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제28회)",
+  "written": {
+   "applyStart": "2027-09-21",
+   "applyEnd": "2027-09-22",
+   "exam": "2027-09-27",
+   "pass": "2027-09-27"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제27회)",
+  "written": {
+   "applyStart": "2027-08-31",
+   "applyEnd": "2027-09-01",
+   "exam": "2027-09-06",
+   "pass": "2027-09-06"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제26회)",
+  "written": {
+   "applyStart": "2027-08-24",
+   "applyEnd": "2027-08-25",
+   "exam": "2027-08-30",
+   "pass": "2027-08-30"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제4회)",
+  "written": {
+   "applyStart": "2027-08-23",
+   "applyEnd": "2027-08-26",
+   "exam": "2027-09-21",
+   "pass": "2027-09-30"
+  },
+  "practical": {
+   "applyStart": "2027-10-05",
+   "applyEnd": "2027-10-08",
+   "exam": "2027-11-27",
+   "pass": "2027-12-24"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기술사 (2027년도 제143회)",
+  "written": {
+   "applyStart": "2027-08-15",
+   "applyEnd": "2027-08-16",
+   "exam": "2027-08-21",
+   "pass": "2027-10-20"
+  },
+  "practical": {
+   "applyStart": "2027-09-20",
+   "applyEnd": "2027-11-04",
+   "exam": "2027-12-04",
+   "pass": "2027-12-31"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제25회)",
+  "written": {
+   "applyStart": "2027-08-11",
+   "applyEnd": "2027-08-12",
+   "exam": "2027-08-17",
+   "pass": "2027-08-17"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제24회)",
+  "written": {
+   "applyStart": "2027-08-03",
+   "applyEnd": "2027-08-04",
+   "exam": "2027-08-09",
+   "pass": "2027-08-09"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제23회)",
+  "written": {
+   "applyStart": "2027-07-20",
+   "applyEnd": "2027-07-21",
+   "exam": "2027-07-26",
+   "pass": "2027-07-26"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기사 (2027년도 제3회)",
+  "written": {
+   "applyStart": "2027-07-20",
+   "applyEnd": "2027-07-23",
+   "exam": "2027-08-13",
+   "pass": "2027-09-08"
+  },
+  "practical": {
+   "applyStart": "2027-09-21",
+   "applyEnd": "2027-09-24",
+   "exam": "2027-10-30",
+   "pass": "2027-12-24"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제22회)",
+  "written": {
+   "applyStart": "2027-07-14",
+   "applyEnd": "2027-07-15",
+   "exam": "2027-07-20",
+   "pass": "2027-07-20"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기술사 (2027년도 제143회)",
+  "written": {
+   "applyStart": "2027-07-12",
+   "applyEnd": "2027-07-15",
+   "exam": "2027-08-21",
+   "pass": "2027-10-20"
+  },
+  "practical": {
+   "applyStart": "2027-09-20",
+   "applyEnd": "2027-11-04",
+   "exam": "2027-12-04",
+   "pass": "2027-12-31"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제21회)",
+  "written": {
+   "applyStart": "2027-06-15",
+   "applyEnd": "2027-06-16",
+   "exam": "2027-06-21",
+   "pass": "2027-06-21"
+  },
+  "practical": {
+   "applyStart": null,
+   "applyEnd": null,
+   "exam": null,
+   "pass": null
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제20회)",
+  "written": {
+   "applyStart": "2027-06-08",
+   "applyEnd": "2027-06-09",
+   "exam": "2027-06-14",
+   "pass": "2027-06-14"
+  },
+  "practical": {
+   "applyStart": "2027-11-25",
+   "applyEnd": "2027-11-26",
+   "exam": "2027-12-06",
+   "pass": "2027-12-23"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능장 (2027년도 제82회)",
+  "written": {
+   "applyStart": "2027-06-07",
+   "applyEnd": "2027-06-10",
+   "exam": "2027-06-26",
+   "pass": "2027-07-07"
+  },
+  "practical": {
+   "applyStart": "2027-07-26",
+   "applyEnd": "2027-07-29",
+   "exam": "2027-08-28",
+   "pass": "2027-09-24"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제3회)",
+  "written": {
+   "applyStart": "2027-06-07",
+   "applyEnd": "2027-06-10",
+   "exam": "2027-06-26",
+   "pass": "2027-07-07"
+  },
+  "practical": {
+   "applyStart": "2027-07-26",
+   "applyEnd": "2027-07-29",
+   "exam": "2027-08-28",
+   "pass": "2027-09-24"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제19회)",
+  "written": {
+   "applyStart": "2027-06-01",
+   "applyEnd": "2027-06-02",
+   "exam": "2027-06-07",
+   "pass": "2027-06-07"
+  },
+  "practical": {
+   "applyStart": "2027-11-11",
+   "applyEnd": "2027-11-12",
+   "exam": "2027-11-22",
+   "pass": "2027-12-09"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제18회)",
+  "written": {
+   "applyStart": "2027-05-25",
+   "applyEnd": "2027-05-26",
+   "exam": "2027-05-31",
+   "pass": "2027-05-31"
+  },
+  "practical": {
+   "applyStart": "2027-10-28",
+   "applyEnd": "2027-10-29",
+   "exam": "2027-11-08",
+   "pass": "2027-11-25"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제17회)",
+  "written": {
+   "applyStart": "2027-05-18",
+   "applyEnd": "2027-05-19",
+   "exam": "2027-05-24",
+   "pass": "2027-05-24"
+  },
+  "practical": {
+   "applyStart": "2027-09-09",
+   "applyEnd": "2027-09-10",
+   "exam": "2027-09-27",
+   "pass": "2027-10-21"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기술사 (2027년도 제142회)",
+  "written": {
+   "applyStart": "2027-05-16",
+   "applyEnd": "2027-05-17",
+   "exam": "2027-05-22",
+   "pass": "2027-06-30"
+  },
+  "practical": {
+   "applyStart": "2027-06-21",
+   "applyEnd": "2027-07-08",
+   "exam": "2027-08-07",
+   "pass": "2027-09-03"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제16회)",
+  "written": {
+   "applyStart": "2027-05-11",
+   "applyEnd": "2027-05-12",
+   "exam": "2027-05-17",
+   "pass": "2027-05-17"
+  },
+  "practical": {
+   "applyStart": "2027-08-26",
+   "applyEnd": "2027-08-27",
+   "exam": "2027-09-06",
+   "pass": "2027-09-30"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제15회)",
+  "written": {
+   "applyStart": "2027-04-28",
+   "applyEnd": "2027-04-29",
+   "exam": "2027-05-04",
+   "pass": "2027-05-04"
+  },
+  "practical": {
+   "applyStart": "2027-08-05",
+   "applyEnd": "2027-08-06",
+   "exam": "2027-08-23",
+   "pass": "2027-09-09"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제14회)",
+  "written": {
+   "applyStart": "2027-04-20",
+   "applyEnd": "2027-04-21",
+   "exam": "2027-04-26",
+   "pass": "2027-04-26"
+  },
+  "practical": {
+   "applyStart": "2027-07-29",
+   "applyEnd": "2027-07-30",
+   "exam": "2027-08-09",
+   "pass": "2027-08-26"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제13회)",
+  "written": {
+   "applyStart": "2027-04-13",
+   "applyEnd": "2027-04-14",
+   "exam": "2027-04-19",
+   "pass": "2027-04-19"
+  },
+  "practical": {
+   "applyStart": "2027-07-08",
+   "applyEnd": "2027-07-09",
+   "exam": "2027-07-20",
+   "pass": "2027-08-05"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기사 (2027년도 제2회)",
+  "written": {
+   "applyStart": "2027-04-12",
+   "applyEnd": "2027-04-15",
+   "exam": "2027-05-07",
+   "pass": "2027-06-02"
+  },
+  "practical": {
+   "applyStart": "2027-06-15",
+   "applyEnd": "2027-06-18",
+   "exam": "2027-07-10",
+   "pass": "2027-09-03"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제12회)",
+  "written": {
+   "applyStart": "2027-04-06",
+   "applyEnd": "2027-04-07",
+   "exam": "2027-04-12",
+   "pass": "2027-04-12"
+  },
+  "practical": {
+   "applyStart": "2027-06-17",
+   "applyEnd": "2027-06-18",
+   "exam": "2027-07-05",
+   "pass": "2027-07-22"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기술사 (2027년도 제142회)",
+  "written": {
+   "applyStart": "2027-04-05",
+   "applyEnd": "2027-04-08",
+   "exam": "2027-05-22",
+   "pass": "2027-06-30"
+  },
+  "practical": {
+   "applyStart": "2027-06-21",
+   "applyEnd": "2027-07-08",
+   "exam": "2027-08-07",
+   "pass": "2027-09-03"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제11회)",
+  "written": {
+   "applyStart": "2027-03-30",
+   "applyEnd": "2027-03-31",
+   "exam": "2027-04-05",
+   "pass": "2027-04-05"
+  },
+  "practical": {
+   "applyStart": "2027-06-03",
+   "applyEnd": "2027-06-04",
+   "exam": "2027-06-21",
+   "pass": "2027-07-08"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제10회)",
+  "written": {
+   "applyStart": "2027-03-23",
+   "applyEnd": "2027-03-24",
+   "exam": "2027-03-29",
+   "pass": "2027-03-29"
+  },
+  "practical": {
+   "applyStart": "2027-05-20",
+   "applyEnd": "2027-05-21",
+   "exam": "2027-05-31",
+   "pass": "2027-06-17"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제9회)",
+  "written": {
+   "applyStart": "2027-03-16",
+   "applyEnd": "2027-03-17",
+   "exam": "2027-03-22",
+   "pass": "2027-03-22"
+  },
+  "practical": {
+   "applyStart": "2027-05-06",
+   "applyEnd": "2027-05-07",
+   "exam": "2027-05-17",
+   "pass": "2027-06-03"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제2회)",
+  "written": {
+   "applyStart": "2027-03-15",
+   "applyEnd": "2027-03-19",
+   "exam": "2027-04-03",
+   "pass": "2027-04-21"
+  },
+  "practical": {
+   "applyStart": "2027-04-26",
+   "applyEnd": "2027-04-29",
+   "exam": "2027-05-29",
+   "pass": "2027-06-25"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제8회)",
+  "written": {
+   "applyStart": "2027-03-09",
+   "applyEnd": "2027-03-10",
+   "exam": "2027-03-15",
+   "pass": "2027-03-15"
+  },
+  "practical": {
+   "applyStart": "2027-04-22",
+   "applyEnd": "2027-04-23",
+   "exam": "2027-05-03",
+   "pass": "2027-05-20"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제7회)",
+  "written": {
+   "applyStart": "2027-03-02",
+   "applyEnd": "2027-03-03",
+   "exam": "2027-03-08",
+   "pass": "2027-03-08"
+  },
+  "practical": {
+   "applyStart": "2027-04-08",
+   "applyEnd": "2027-04-09",
+   "exam": "2027-04-19",
+   "pass": "2027-05-06"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제6회)",
+  "written": {
+   "applyStart": "2027-02-24",
+   "applyEnd": "2027-02-25",
+   "exam": "2027-03-02",
+   "pass": "2027-03-02"
+  },
+  "practical": {
+   "applyStart": "2027-03-25",
+   "applyEnd": "2027-03-26",
+   "exam": "2027-04-05",
+   "pass": "2027-04-22"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제5회)",
+  "written": {
+   "applyStart": "2027-02-16",
+   "applyEnd": "2027-02-17",
+   "exam": "2027-02-22",
+   "pass": "2027-02-22"
+  },
+  "practical": {
+   "applyStart": "2027-03-11",
+   "applyEnd": "2027-03-12",
+   "exam": "2027-03-22",
+   "pass": "2027-04-08"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기사 (2027년도 제1회)",
+  "written": {
+   "applyStart": "2027-02-02",
+   "applyEnd": "2027-02-03",
+   "exam": "2027-02-12",
+   "pass": "2027-03-10"
+  },
+  "practical": {
+   "applyStart": "2027-03-22",
+   "applyEnd": "2027-03-25",
+   "exam": "2027-04-17",
+   "pass": "2027-06-04"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제4회)",
+  "written": {
+   "applyStart": "2027-01-26",
+   "applyEnd": "2027-01-27",
+   "exam": "2027-02-01",
+   "pass": "2027-02-01"
+  },
+  "practical": {
+   "applyStart": "2027-02-18",
+   "applyEnd": "2027-02-19",
+   "exam": "2027-03-08",
+   "pass": "2027-03-25"
+  }
+ },
+ {
+  "year": 2027,
   "name": "국가기술자격 기술사 (2027년도 제141회)",
   "written": {
    "applyStart": "2027-01-24",
@@ -9,10 +793,90 @@
    "pass": "2027-03-17"
   },
   "practical": {
-   "applyStart": null,
-   "applyEnd": null,
-   "exam": null,
-   "pass": null
+   "applyStart": "2027-03-08",
+   "applyEnd": "2027-04-01",
+   "exam": "2027-05-01",
+   "pass": "2027-05-28"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제3회)",
+  "written": {
+   "applyStart": "2027-01-19",
+   "applyEnd": "2027-01-20",
+   "exam": "2027-01-25",
+   "pass": "2027-01-25"
+  },
+  "practical": {
+   "applyStart": "2027-02-04",
+   "applyEnd": "2027-02-05",
+   "exam": "2027-02-22",
+   "pass": "2027-03-11"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기사 (2027년도 제1회)",
+  "written": {
+   "applyStart": "2027-01-18",
+   "applyEnd": "2027-01-21",
+   "exam": "2027-02-12",
+   "pass": "2027-03-10"
+  },
+  "practical": {
+   "applyStart": "2027-03-22",
+   "applyEnd": "2027-03-25",
+   "exam": "2027-04-17",
+   "pass": "2027-06-04"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능장 (2027년도 제81회)",
+  "written": {
+   "applyStart": "2027-01-17",
+   "applyEnd": "2027-01-18",
+   "exam": "2027-01-23",
+   "pass": "2027-01-29"
+  },
+  "practical": {
+   "applyStart": "2027-02-02",
+   "applyEnd": "2027-02-05",
+   "exam": "2027-03-13",
+   "pass": "2027-04-09"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제1회)",
+  "written": {
+   "applyStart": "2027-01-13",
+   "applyEnd": "2027-01-14",
+   "exam": "2027-01-19",
+   "pass": "2027-01-29"
+  },
+  "practical": {
+   "applyStart": "2027-02-02",
+   "applyEnd": "2027-02-05",
+   "exam": "2027-03-13",
+   "pass": "2027-04-09"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제2회)",
+  "written": {
+   "applyStart": "2027-01-12",
+   "applyEnd": "2027-01-13",
+   "exam": "2027-01-18",
+   "pass": "2027-01-18"
+  },
+  "practical": {
+   "applyStart": "2027-01-21",
+   "applyEnd": "2027-01-22",
+   "exam": "2027-02-01",
+   "pass": "2027-02-18"
   }
  },
  {
@@ -25,10 +889,58 @@
    "pass": "2027-03-17"
   },
   "practical": {
-   "applyStart": null,
-   "applyEnd": null,
-   "exam": null,
-   "pass": null
+   "applyStart": "2027-03-08",
+   "applyEnd": "2027-04-01",
+   "exam": "2027-05-01",
+   "pass": "2027-05-28"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능장 (2027년도 제81회)",
+  "written": {
+   "applyStart": "2027-01-05",
+   "applyEnd": "2027-01-08",
+   "exam": "2027-01-23",
+   "pass": "2027-01-29"
+  },
+  "practical": {
+   "applyStart": "2027-02-02",
+   "applyEnd": "2027-02-05",
+   "exam": "2027-03-13",
+   "pass": "2027-04-09"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제1회)",
+  "written": {
+   "applyStart": "2027-01-05",
+   "applyEnd": "2027-01-06",
+   "exam": "2027-01-11",
+   "pass": "2027-01-11"
+  },
+  "practical": {
+   "applyStart": "2027-01-07",
+   "applyEnd": "2027-01-08",
+   "exam": "2027-01-18",
+   "pass": "2027-02-04"
+  }
+ },
+ {
+  "year": 2027,
+  "name": "국가기술자격 기능사 (2027년도 제1회)",
+  "written": {
+   "applyStart": "2027-01-05",
+   "applyEnd": "2027-01-08",
+   "exam": "2027-01-19",
+   "pass": "2027-01-29"
+  },
+  "practical": {
+   "applyStart": "2027-02-02",
+   "applyEnd": "2027-02-05",
+   "exam": "2027-03-13",
+   "pass": "2027-04-09"
   }
  }
 ]
