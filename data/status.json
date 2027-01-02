@@ -1,14 +1,14 @@
 {
- "ran": "2027-01-01T01:43:41.409Z",
- "today": "2027-01-01",
+ "ran": "2027-01-02T01:45:00.778Z",
+ "today": "2027-01-02",
  "sources": {
   "support": {
    "ok": true,
-   "count": 1036
+   "count": 281
   },
   "services": {
    "ok": true,
-   "count": 8661
+   "count": 8669
   },
   "exams": {
    "ok": true,
